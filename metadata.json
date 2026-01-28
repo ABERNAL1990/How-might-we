@@ -1,0 +1,5 @@
+{
+  "name": "Design Thinking Persona Analyzer",
+  "description": "An AI-powered tool for design students to analyze user personas, generate deep insights, and formulate 'How Might We' questions using Gemini AI.",
+  "requestFramePermissions": []
+}
